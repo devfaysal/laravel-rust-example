@@ -10,23 +10,17 @@ You’ll need Rust 1.99 or newer with Cargo, Node.js and npm (Node 24.11+ within
 
 ### 1. Configure MySQL
 
-Use an existing database named `rust`, or create it from a MySQL session.
-
-```sql
-CREATE DATABASE IF NOT EXISTS rust CHARACTER SET utf8mb4;
-```
-
-On a fresh checkout, copy the environment template.
+If you don't already have a `.env` file, copy the environment template.
 
 ```sh
 cp .env.example .env
 ```
 
-If you already have a local `.env`, edit it directly. Set the MySQL credentials in the connection URL.
+You can use any MySQL database. In `.env`, set `DATABASE_URL` to your connection URL. Replace `USERNAME`, `PASSWORD`, and `DATABASE_NAME` with your own values, and adjust the host and port if needed.
 
 ```dotenv
 DB_CONNECTION=mysql
-DATABASE_URL=mysql://USERNAME:PASSWORD@127.0.0.1:3306/rust
+DATABASE_URL=mysql://USERNAME:PASSWORD@127.0.0.1:3306/DATABASE_NAME
 ```
 
 ### 2. Install dependencies and load the data
