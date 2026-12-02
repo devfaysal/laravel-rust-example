@@ -1,0 +1,39 @@
+# Rust
+/target
+
+# Node and Vite
+/node_modules
+/.vite
+
+# Vite build output and dev server hot file
+/public/build
+/public/hot
+
+# Vite SSR bundle
+/bootstrap/ssr
+
+# Local environment
+.env
+.env.*
+!.env.example
+/.cargo/config.local.toml
+/.cargo/credentials
+/.cargo/credentials.toml
+/.npmrc
+/.aws/
+/.ssh/
+/.codex/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local tooling and runtime files
+/.idea/
+/.vscode/
+.DS_Store
+*.log
+/storage/framework/
+/public/storage
+/database/*.sqlite*
+/coverage/
